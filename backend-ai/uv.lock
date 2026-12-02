@@ -1604,7 +1604,7 @@ requires-dist = [
     { name = "pypdf", specifier = ">=6.21.4,<8" },
     { name = "python-multipart", specifier = ">=0.0.20,<1" },
     { name = "qdrant-client", specifier = ">=1.18,<2" },
-    { name = "redis", specifier = ">=5,<8" },
+    { name = "redis", specifier = ">=5,<9" },
     { name = "setuptools", specifier = ">=78.1.1" },
     { name = "urllib3", specifier = ">=2.8.0" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.35,<1" },
