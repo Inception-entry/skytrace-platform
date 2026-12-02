@@ -50,6 +50,8 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
+          mvn-mirrors: |
+            google-central:https://maven-central.storage-download.googleapis.com/maven2/:central
       - name: Test and package
         run: ../scripts/ci/mvn-with-retry.sh verify
 
@@ -69,6 +71,8 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
+          mvn-mirrors: |
+            google-central:https://maven-central.storage-download.googleapis.com/maven2/:central
       - name: Test and package
         run: ../scripts/ci/mvn-with-retry.sh verify
 
