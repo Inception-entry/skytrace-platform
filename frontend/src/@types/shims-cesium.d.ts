@@ -1,13 +1,11 @@
-declare module 'cesium' {
-  import('cesium')
-  import { ImageryLayer, Viewer } from 'cesium'
-  import CesiumLibs from '@/libs/cesium/cesium-libs'
-  import ImageryLayerCoordinateTransform from '@/libs/cesium/libs/imagery-layer-coordinate-transform/ImageryLayerCoordinateTransform'
+import type CesiumLibs from '@/libs/cesium/cesium-libs'
+import type ImageryLayerCoordinateTransform from '@/libs/cesium/libs/imagery-layer-coordinate-transform/ImageryLayerCoordinateTransform'
 
+declare module 'cesium' {
   interface ImageryLayer {
     name: string
     uuid: string
-    coordinateTransform: ?ImageryLayerCoordinateTransform
+    coordinateTransform?: ImageryLayerCoordinateTransform | null
   }
 
   interface Viewer {
