@@ -42,7 +42,7 @@
     "vite": "^6.4.6",
     "vite-plugin-cesium": "^1.2.23",
     "vite-plugin-compression": "^0.5.1",
-    "vue-eslint-parser": "^10.4.2",
+    "vue-eslint-parser": "^10.5.1",
     "vue-tsc": "^3.3.14"
   },
   "overrides": {
