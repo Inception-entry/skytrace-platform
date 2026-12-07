@@ -22,7 +22,7 @@
     "js-cookie": "^3.0.5",
     "keycloak-js": "26.2.5",
     "pinia": "^4.1.0",
-    "vue": "^3.5.45",
+    "vue": "^3.5.47",
     "vue-router": "^4.6.5"
   },
   "devDependencies": {
@@ -30,7 +30,7 @@
     "@types/node": "^22.20.7",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vue/runtime-core": "^3.5.46",
     "@vue/tsconfig": "^0.9.1",
     "eslint": "^8.57.1",
@@ -42,11 +42,11 @@
     "vite": "^6.4.6",
     "vite-plugin-cesium": "^1.2.23",
     "vite-plugin-compression": "^0.5.1",
-    "vue-eslint-parser": "^10.4.2",
+    "vue-eslint-parser": "^10.5.1",
     "vue-tsc": "^3.3.14"
   },
   "overrides": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "js-yaml": "^4.3.2",
     "source-map-js": "1.2.2"
   }
